@@ -1,6 +1,21 @@
 {
- "updated_at": "2026-12-29T05:16:25+09:00",
- "asof": "2026-12-28",
- "universe_size": 737,
- "signals": []
+ "updated_at": "2026-12-29T17:20:29+09:00",
+ "asof": "2026-12-29",
+ "universe_size": 728,
+ "signals": [
+  {
+   "signal_date": "2026-12-29",
+   "cross_date": "2026-12-23",
+   "window_end": "2027-02-20",
+   "day_no": 7,
+   "bar_no": 4,
+   "close": 81900.0,
+   "change_pct": 14.23,
+   "volume": 725506,
+   "code": "140410",
+   "name": "메지온",
+   "market": "KOSDAQ",
+   "chart": "charts/140410_2026-12-29.json"
+  }
+ ]
 }
