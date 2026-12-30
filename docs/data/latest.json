@@ -1,21 +1,63 @@
 {
- "updated_at": "2026-12-30T02:29:16+09:00",
- "asof": "2026-12-29",
- "universe_size": 742,
+ "updated_at": "2026-12-30T16:54:46+09:00",
+ "asof": "2026-12-30",
+ "universe_size": 716,
  "signals": [
   {
-   "signal_date": "2026-12-29",
-   "cross_date": "2026-12-23",
-   "window_end": "2027-02-20",
-   "day_no": 7,
-   "bar_no": 4,
-   "close": 81900.0,
-   "change_pct": 14.23,
-   "volume": 725506,
-   "code": "140410",
-   "name": "메지온",
+   "signal_date": "2026-12-30",
+   "cross_date": "2026-11-26",
+   "window_end": "2027-01-24",
+   "day_no": 35,
+   "bar_no": 24,
+   "close": 53200.0,
+   "change_pct": 18.75,
+   "volume": 37877,
+   "code": "011390",
+   "name": "부산산업",
+   "market": "KOSPI",
+   "chart": "charts/011390_2026-12-30.json"
+  },
+  {
+   "signal_date": "2026-12-30",
+   "cross_date": "2026-11-20",
+   "window_end": "2027-01-18",
+   "day_no": 41,
+   "bar_no": 28,
+   "close": 1589000.0,
+   "change_pct": 8.46,
+   "volume": 114333,
+   "code": "207940",
+   "name": "삼성바이오로직스",
+   "market": "KOSPI",
+   "chart": "charts/207940_2026-12-30.json"
+  },
+  {
+   "signal_date": "2026-12-30",
+   "cross_date": "2026-12-16",
+   "window_end": "2027-02-13",
+   "day_no": 15,
+   "bar_no": 10,
+   "close": 32450.0,
+   "change_pct": 2.37,
+   "volume": 447388,
+   "code": "004020",
+   "name": "현대제철",
+   "market": "KOSPI",
+   "chart": "charts/004020_2026-12-30.json"
+  },
+  {
+   "signal_date": "2026-12-30",
+   "cross_date": "2026-12-14",
+   "window_end": "2027-02-11",
+   "day_no": 17,
+   "bar_no": 12,
+   "close": 9430.0,
+   "change_pct": 0.43,
+   "volume": 419125,
+   "code": "064550",
+   "name": "바이오니아",
    "market": "KOSDAQ",
-   "chart": "charts/140410_2026-12-29.json"
+   "chart": "charts/064550_2026-12-30.json"
   }
  ]
 }
